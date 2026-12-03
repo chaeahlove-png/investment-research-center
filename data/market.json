@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T11:56:32Z",
+  "generatedAt": "2026-12-03T21:40:17Z",
   "runStatus": "OK",
   "collected": 4,
   "expected": 4,
@@ -43,11 +43,11 @@
     "us10y": {
       "label": "미국 10년 국채금리",
       "status": "OK",
-      "value": 5.06,
+      "value": 5.07,
       "unit": "%",
-      "asOf": "2026-12-01",
-      "prev": 4.93,
-      "prevDate": "2026-11-30",
+      "asOf": "2026-12-02",
+      "prev": 5.06,
+      "prevDate": "2026-12-01",
       "source": "FRED DGS10 (Federal Reserve H.15)",
       "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-10-04",
       "maxAgeDays": 6,
@@ -85,16 +85,16 @@
     "usdkrw": {
       "label": "USD/KRW",
       "status": "OK",
-      "value": 1327.3858,
+      "value": 1343.12,
       "unit": "KRW",
-      "asOf": "2026-12-02",
-      "prev": 1327.4503,
-      "prevDate": "2026-12-01",
-      "source": "ECB 기준환율 교차계산 (EUR/KRW ÷ EUR/USD)",
-      "sourceUrl": "https://data.ecb.europa.eu/data/datasets/EXR",
+      "asOf": "2026-11-23",
+      "prev": 1342.41,
+      "prevDate": "2026-11-20",
+      "source": "Federal Reserve H.10 (FRED DEXKOUS)",
+      "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXKOUS&cosd=2026-10-04",
       "maxAgeDays": 6,
       "note": "ECB 14:15 CET 기준환율로 계산한 참고 환율",
-      "fallbackUsed": false
+      "fallbackUsed": true
     }
   }
 }

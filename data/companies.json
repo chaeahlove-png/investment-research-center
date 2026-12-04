@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-03T22:03:41Z",
+ "generatedAt": "2026-12-04T11:29:51Z",
  "source": "SEC EDGAR (data.sec.gov)",
  "companies": {
   "QCOM": {
@@ -5437,6 +5437,15 @@
    "fiscalYearEnd": "1231",
    "filings": [
     {
+     "form": "8-K",
+     "date": "2026-12-04",
+     "reportDate": "2026-12-03",
+     "accn": "0001628280-26-077324",
+     "desc": "8-K",
+     "items": "5.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm"
+    },
+    {
      "form": "10-Q",
      "date": "2026-10-22",
      "reportDate": "2026-09-30",
@@ -5561,15 +5570,6 @@
      "desc": "8-K",
      "items": "2.02,9.01",
      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026000016/tsla-20260102.htm"
-    },
-    {
-     "form": "8-K",
-     "date": "2025-11-07",
-     "reportDate": "2025-11-06",
-     "accn": "0001104659-25-108507",
-     "desc": "FORM 8-K",
-     "items": "5.02,5.07,9.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465925108507/tm2530590d1_8k.htm"
     }
    ],
    "metrics": {

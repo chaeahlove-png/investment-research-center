@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-08T08:07:35Z",
+ "generatedAt": "2026-12-09T07:37:19Z",
  "source": "SEC EDGAR (data.sec.gov)",
  "companies": {
   "QCOM": {
@@ -2853,6 +2853,15 @@
    "filings": [
     {
      "form": "8-K",
+     "date": "2026-12-08",
+     "reportDate": "2026-12-02",
+     "accn": "0000002488-26-000223",
+     "desc": "8-K",
+     "items": "5.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm"
+    },
+    {
+     "form": "8-K",
      "date": "2026-11-20",
      "reportDate": "2026-11-18",
      "accn": "0000002488-26-000218",
@@ -2976,15 +2985,6 @@
      "desc": "8-K",
      "items": "5.02",
      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000029/amd-20260210.htm"
-    },
-    {
-     "form": "10-K/A",
-     "date": "2026-02-04",
-     "reportDate": "2025-12-27",
-     "accn": "0000002488-26-000021",
-     "desc": "10-K/A",
-     "items": "",
-     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000021/amd-20251227.htm"
     }
    ],
    "metrics": {
@@ -5009,6 +5009,15 @@
    "filings": [
     {
      "form": "8-K",
+     "date": "2026-12-08",
+     "reportDate": "2026-12-03",
+     "accn": "0001628280-26-077948",
+     "desc": "8-K",
+     "items": "5.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm"
+    },
+    {
+     "form": "8-K",
      "date": "2026-11-23",
      "reportDate": "2026-11-18",
      "accn": "0001628280-26-075541",
@@ -5132,15 +5141,6 @@
      "desc": "10-K",
      "items": "",
      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
-    },
-    {
-     "form": "8-K",
-     "date": "2026-01-28",
-     "reportDate": "2026-01-28",
-     "accn": "0001628280-26-003832",
-     "desc": "8-K",
-     "items": "2.02,9.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003832/meta-20260128.htm"
     }
    ],
    "metrics": {

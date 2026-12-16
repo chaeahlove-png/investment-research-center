@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T09:55:15Z",
+  "generatedAt": "2026-12-16T19:34:26Z",
   "runStatus": "OK",
   "collected": 4,
   "expected": 4,
@@ -85,11 +85,11 @@
     "usdkrw": {
       "label": "USD/KRW",
       "status": "OK",
-      "value": 1341.5541,
+      "value": 1351.5041,
       "unit": "KRW",
-      "asOf": "2026-12-15",
-      "prev": 1325.3766,
-      "prevDate": "2026-12-14",
+      "asOf": "2026-12-16",
+      "prev": 1341.5541,
+      "prevDate": "2026-12-15",
       "source": "ECB 기준환율 교차계산 (EUR/KRW ÷ EUR/USD)",
       "sourceUrl": "https://data.ecb.europa.eu/data/datasets/EXR",
       "maxAgeDays": 6,

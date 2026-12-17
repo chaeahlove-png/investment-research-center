@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-16T10:09:43Z",
+ "generatedAt": "2026-12-17T03:11:27Z",
  "source": "SEC EDGAR (data.sec.gov)",
  "companies": {
   "QCOM": {
@@ -830,6 +830,15 @@
    "filings": [
     {
      "form": "6-K",
+     "date": "2026-12-16",
+     "reportDate": "2026-12-16",
+     "accn": "0001046179-26-000876",
+     "desc": "6-K",
+     "items": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm"
+    },
+    {
+     "form": "6-K",
      "date": "2026-12-10",
      "reportDate": "2026-11-30",
      "accn": "0001046179-26-000870",
@@ -953,15 +962,6 @@
      "desc": "6-K",
      "items": "",
      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000545/tsm-monthend6kx20260825.htm"
-    },
-    {
-     "form": "6-K",
-     "date": "2026-08-14",
-     "reportDate": "2026-06-30",
-     "accn": "0001046179-26-000541",
-     "desc": "6-K",
-     "items": "",
-     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000541/tsm-fsx20260814x6k.htm"
     }
    ],
    "metrics": {
@@ -1962,6 +1962,15 @@
    "fiscalYearEnd": "1101",
    "filings": [
     {
+     "form": "10-K",
+     "date": "2026-12-16",
+     "reportDate": "2026-11-01",
+     "accn": "0001730168-26-000094",
+     "desc": "10-K",
+     "items": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+    },
+    {
      "form": "8-K",
      "date": "2026-12-09",
      "reportDate": "2026-12-09",
@@ -2086,15 +2095,6 @@
      "desc": "8-K",
      "items": "2.02,8.01,9.01",
      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000011/avgo-20260304.htm"
-    },
-    {
-     "form": "8-K",
-     "date": "2026-03-02",
-     "reportDate": "2026-02-24",
-     "accn": "0001193125-26-085656",
-     "desc": "8-K",
-     "items": "5.02",
-     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526085656/d305325d8k.htm"
     }
    ],
    "metrics": {
@@ -2115,17 +2115,17 @@
       "yoyPct": 85.5
      },
      "fy": {
-      "value": 63887000000,
-      "start": "2024-11-04",
-      "end": "2025-11-02",
+      "value": 106531000000,
+      "start": "2025-11-03",
+      "end": "2026-11-01",
       "form": "10-K",
-      "filed": "2025-12-18",
-      "accn": "0001730168-25-000121",
-      "fy": 2025,
+      "filed": "2026-12-16",
+      "accn": "0001730168-26-000094",
+      "fy": 2026,
       "fp": "FY",
-      "prevValue": 51574000000,
-      "prevEnd": "2024-11-03",
-      "yoyPct": 23.87
+      "prevValue": 63887000000,
+      "prevEnd": "2025-11-02",
+      "yoyPct": 66.75
      }
     },
     "operatingIncome": {
@@ -2145,17 +2145,17 @@
       "yoyPct": 171.02
      },
      "fy": {
-      "value": 25484000000,
-      "start": "2024-11-04",
-      "end": "2025-11-02",
+      "value": 54742000000,
+      "start": "2025-11-03",
+      "end": "2026-11-01",
       "form": "10-K",
-      "filed": "2025-12-18",
-      "accn": "0001730168-25-000121",
-      "fy": 2025,
+      "filed": "2026-12-16",
+      "accn": "0001730168-26-000094",
+      "fy": 2026,
       "fp": "FY",
-      "prevValue": 13463000000,
-      "prevEnd": "2024-11-03",
-      "yoyPct": 89.29
+      "prevValue": 25484000000,
+      "prevEnd": "2025-11-02",
+      "yoyPct": 114.81
      }
     },
     "netIncome": {
@@ -2205,17 +2205,17 @@
       "yoyPct": 215.29
      },
      "fy": {
-      "value": 4.77,
-      "start": "2024-11-04",
-      "end": "2025-11-02",
+      "value": 9.31,
+      "start": "2025-11-03",
+      "end": "2026-11-01",
       "form": "10-K",
-      "filed": "2025-12-18",
-      "accn": "0001730168-25-000121",
-      "fy": 2025,
+      "filed": "2026-12-16",
+      "accn": "0001730168-26-000094",
+      "fy": 2026,
       "fp": "FY",
-      "prevValue": 1.23,
-      "prevEnd": "2024-11-03",
-      "yoyPct": 287.8
+      "prevValue": 4.77,
+      "prevEnd": "2025-11-02",
+      "yoyPct": 95.18
      }
     },
     "grossProfit": {
@@ -2235,17 +2235,17 @@
       "yoyPct": 91.12
      },
      "fy": {
-      "value": 43294000000,
-      "start": "2024-11-04",
-      "end": "2025-11-02",
+      "value": 73013000000,
+      "start": "2025-11-03",
+      "end": "2026-11-01",
       "form": "10-K",
-      "filed": "2025-12-18",
-      "accn": "0001730168-25-000121",
-      "fy": 2025,
+      "filed": "2026-12-16",
+      "accn": "0001730168-26-000094",
+      "fy": 2026,
       "fp": "FY",
-      "prevValue": 32509000000,
-      "prevEnd": "2024-11-03",
-      "yoyPct": 33.18
+      "prevValue": 43294000000,
+      "prevEnd": "2025-11-02",
+      "yoyPct": 68.64
      }
     },
     "rnd": {
@@ -2265,17 +2265,17 @@
       "yoyPct": -5.08
      },
      "fy": {
-      "value": 10977000000,
-      "start": "2024-11-04",
-      "end": "2025-11-02",
+      "value": 11826000000,
+      "start": "2025-11-03",
+      "end": "2026-11-01",
       "form": "10-K",
-      "filed": "2025-12-18",
-      "accn": "0001730168-25-000121",
-      "fy": 2025,
+      "filed": "2026-12-16",
+      "accn": "0001730168-26-000094",
+      "fy": 2026,
       "fp": "FY",
-      "prevValue": 9310000000,
-      "prevEnd": "2024-11-03",
-      "yoyPct": 17.91
+      "prevValue": 10977000000,
+      "prevEnd": "2025-11-02",
+      "yoyPct": 7.73
      }
     },
     "ocf": {
@@ -2295,17 +2295,17 @@
       "yoyPct": 35.12
      },
      "fy": {
-      "value": 27537000000,
-      "start": "2024-11-04",
-      "end": "2025-11-02",
+      "value": 47239000000,
+      "start": "2025-11-03",
+      "end": "2026-11-01",
       "form": "10-K",
-      "filed": "2025-12-18",
-      "accn": "0001730168-25-000121",
-      "fy": 2025,
+      "filed": "2026-12-16",
+      "accn": "0001730168-26-000094",
+      "fy": 2026,
       "fp": "FY",
-      "prevValue": 19962000000,
-      "prevEnd": "2024-11-03",
-      "yoyPct": 37.95
+      "prevValue": 27537000000,
+      "prevEnd": "2025-11-02",
+      "yoyPct": 71.55
      }
     },
     "capex": {
@@ -2325,17 +2325,17 @@
       "yoyPct": 150.0
      },
      "fy": {
-      "value": 623000000,
-      "start": "2024-11-04",
-      "end": "2025-11-02",
+      "value": 1958000000,
+      "start": "2025-11-03",
+      "end": "2026-11-01",
       "form": "10-K",
-      "filed": "2025-12-18",
-      "accn": "0001730168-25-000121",
-      "fy": 2025,
+      "filed": "2026-12-16",
+      "accn": "0001730168-26-000094",
+      "fy": 2026,
       "fp": "FY",
-      "prevValue": 548000000,
-      "prevEnd": "2024-11-03",
-      "yoyPct": 13.69
+      "prevValue": 623000000,
+      "prevEnd": "2025-11-02",
+      "yoyPct": 214.29
      }
     }
    },
@@ -2349,18 +2349,18 @@
      "concept": "us-gaap:StockholdersEquity"
     },
     "cash": {
-     "value": 23975000000,
-     "end": "2026-08-02",
-     "form": "10-Q",
-     "filed": "2026-09-10",
+     "value": 28624000000,
+     "end": "2026-11-01",
+     "form": "10-K",
+     "filed": "2026-12-16",
      "unit": "USD",
      "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
     },
     "sharesOutstanding": {
-     "value": 4773629865,
-     "end": "2026-08-28",
-     "form": "10-Q",
-     "filed": "2026-09-10",
+     "value": 4783976303,
+     "end": "2026-11-27",
+     "form": "10-K",
+     "filed": "2026-12-16",
      "unit": "shares",
      "concept": "dei:EntityCommonStockSharesOutstanding"
     }
@@ -2368,48 +2368,48 @@
    "segments": {
     "status": "OK",
     "filing": {
-     "form": "10-Q",
-     "filed": "2026-09-10",
-     "accn": "0001730168-26-000080",
-     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+     "form": "10-K",
+     "filed": "2026-12-16",
+     "accn": "0001730168-26-000094",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
     },
     "revenue": {
      "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
-     "start": "2026-05-04",
-     "end": "2026-08-02",
-     "total": 29591000000.0,
+     "start": "2025-11-03",
+     "end": "2026-11-01",
+     "total": 106531000000.0,
      "rows": [
       {
        "member": "avgo:SemiconductorSolutionsMember",
        "name": "Semiconductor Solutions",
-       "value": 20839000000.0,
-       "share": 70.4
+       "value": 74897000000.0,
+       "share": 70.3
       },
       {
        "member": "avgo:InfrastructureSoftwareMember",
        "name": "Infrastructure Software",
-       "value": 8752000000.0,
-       "share": 29.6
+       "value": 31634000000.0,
+       "share": 29.7
       }
      ]
     },
     "profit": {
      "concept": "us-gaap:OperatingIncomeLoss",
-     "start": "2026-05-04",
-     "end": "2026-08-02",
-     "total": 15955000000.0,
+     "start": "2025-11-03",
+     "end": "2026-11-01",
+     "total": 54742000000.0,
      "rows": [
       {
        "member": "avgo:SemiconductorSolutionsMember",
        "name": "Semiconductor Solutions",
-       "value": 12770000000.0,
-       "share": 80.0
+       "value": 45688000000.0,
+       "share": 83.5
       },
       {
        "member": "avgo:InfrastructureSoftwareMember",
        "name": "Infrastructure Software",
-       "value": 7325000000.0,
-       "share": 45.9
+       "value": 25712000000.0,
+       "share": 47.0
       }
      ]
     },

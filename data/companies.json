@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T03:11:27Z",
+ "generatedAt": "2026-12-18T02:08:08Z",
  "source": "SEC EDGAR (data.sec.gov)",
  "companies": {
   "QCOM": {
@@ -830,6 +830,15 @@
    "filings": [
     {
      "form": "6-K",
+     "date": "2026-12-17",
+     "reportDate": "2026-12-17",
+     "accn": "0001046179-26-000878",
+     "desc": "6-K",
+     "items": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm"
+    },
+    {
+     "form": "6-K",
      "date": "2026-12-16",
      "reportDate": "2026-12-16",
      "accn": "0001046179-26-000876",
@@ -953,15 +962,6 @@
      "desc": "6-K",
      "items": "",
      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000552/tsm-dividendadjustmentx202.htm"
-    },
-    {
-     "form": "6-K",
-     "date": "2026-08-25",
-     "reportDate": "2026-07-31",
-     "accn": "0001046179-26-000545",
-     "desc": "6-K",
-     "items": "",
-     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000545/tsm-monthend6kx20260825.htm"
     }
    ],
    "metrics": {
@@ -2428,6 +2428,15 @@
    "filings": [
     {
      "form": "8-K",
+     "date": "2026-12-17",
+     "reportDate": "2026-12-17",
+     "accn": "0000723125-26-000042",
+     "desc": "8-K",
+     "items": "2.02,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm"
+    },
+    {
+     "form": "8-K",
      "date": "2026-11-05",
      "reportDate": "2026-11-02",
      "accn": "0001104659-26-123389",
@@ -2551,15 +2560,6 @@
      "desc": "8-K",
      "items": "2.02,9.01",
      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000044/mu-20251217.htm"
-    },
-    {
-     "form": "8-K",
-     "date": "2025-10-21",
-     "reportDate": "2025-10-15",
-     "accn": "0001104659-25-101237",
-     "desc": "FORM 8-K",
-     "items": "5.02,9.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465925101237/tm2529116d1_8k.htm"
     }
    ],
    "metrics": {

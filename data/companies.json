@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T02:08:08Z",
+ "generatedAt": "2026-12-21T01:58:06Z",
  "source": "SEC EDGAR (data.sec.gov)",
  "companies": {
   "QCOM": {
@@ -2427,6 +2427,15 @@
    "fiscalYearEnd": "0902",
    "filings": [
     {
+     "form": "10-Q",
+     "date": "2026-12-18",
+     "reportDate": "2026-12-03",
+     "accn": "0000723125-26-000044",
+     "desc": "10-Q",
+     "items": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+    },
+    {
      "form": "8-K",
      "date": "2026-12-17",
      "reportDate": "2026-12-17",
@@ -2551,15 +2560,6 @@
      "desc": "10-Q",
      "items": "",
      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000046/mu-20251127.htm"
-    },
-    {
-     "form": "8-K",
-     "date": "2025-12-17",
-     "reportDate": "2025-12-17",
-     "accn": "0000723125-25-000044",
-     "desc": "8-K",
-     "items": "2.02,9.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000044/mu-20251217.htm"
     }
    ],
    "metrics": {
@@ -2567,17 +2567,17 @@
      "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
      "unit": "USD",
      "q": {
-      "value": 41456000000,
-      "start": "2026-02-27",
-      "end": "2026-05-28",
+      "value": 63613000000,
+      "start": "2026-09-04",
+      "end": "2026-12-03",
       "form": "10-Q",
-      "filed": "2026-06-25",
-      "accn": "0000723125-26-000015",
-      "fy": 2026,
-      "fp": "Q3",
-      "prevValue": 9301000000,
-      "prevEnd": "2025-05-29",
-      "yoyPct": 345.72
+      "filed": "2026-12-18",
+      "accn": "0000723125-26-000044",
+      "fy": 2027,
+      "fp": "Q1",
+      "prevValue": 13643000000,
+      "prevEnd": "2025-11-27",
+      "yoyPct": 366.27
      },
      "fy": {
       "value": 133188000000,
@@ -2597,17 +2597,17 @@
      "concept": "us-gaap:OperatingIncomeLoss",
      "unit": "USD",
      "q": {
-      "value": 33318000000,
-      "start": "2026-02-27",
-      "end": "2026-05-28",
+      "value": 52763000000,
+      "start": "2026-09-04",
+      "end": "2026-12-03",
       "form": "10-Q",
-      "filed": "2026-06-25",
-      "accn": "0000723125-26-000015",
-      "fy": 2026,
-      "fp": "Q3",
-      "prevValue": 2169000000,
-      "prevEnd": "2025-05-29",
-      "yoyPct": 1436.1
+      "filed": "2026-12-18",
+      "accn": "0000723125-26-000044",
+      "fy": 2027,
+      "fp": "Q1",
+      "prevValue": 6136000000,
+      "prevEnd": "2025-11-27",
+      "yoyPct": 759.89
      },
      "fy": {
       "value": 99340000000,
@@ -2627,17 +2627,17 @@
      "concept": "us-gaap:NetIncomeLoss",
      "unit": "USD",
      "q": {
-      "value": 28243000000,
-      "start": "2026-02-27",
-      "end": "2026-05-28",
+      "value": 47211000000,
+      "start": "2026-09-04",
+      "end": "2026-12-03",
       "form": "10-Q",
-      "filed": "2026-06-25",
-      "accn": "0000723125-26-000015",
-      "fy": 2026,
-      "fp": "Q3",
-      "prevValue": 1885000000,
-      "prevEnd": "2025-05-29",
-      "yoyPct": 1398.3
+      "filed": "2026-12-18",
+      "accn": "0000723125-26-000044",
+      "fy": 2027,
+      "fp": "Q1",
+      "prevValue": 5240000000,
+      "prevEnd": "2025-11-27",
+      "yoyPct": 800.97
      },
      "fy": {
       "value": 84969000000,
@@ -2657,17 +2657,17 @@
      "concept": "us-gaap:EarningsPerShareDiluted",
      "unit": "USD/shares",
      "q": {
-      "value": 24.67,
-      "start": "2026-02-27",
-      "end": "2026-05-28",
+      "value": 41.19,
+      "start": "2026-09-04",
+      "end": "2026-12-03",
       "form": "10-Q",
-      "filed": "2026-06-25",
-      "accn": "0000723125-26-000015",
-      "fy": 2026,
-      "fp": "Q3",
-      "prevValue": 1.68,
-      "prevEnd": "2025-05-29",
-      "yoyPct": 1368.45
+      "filed": "2026-12-18",
+      "accn": "0000723125-26-000044",
+      "fy": 2027,
+      "fp": "Q1",
+      "prevValue": 4.6,
+      "prevEnd": "2025-11-27",
+      "yoyPct": 795.43
      },
      "fy": {
       "value": 74.33,
@@ -2687,17 +2687,17 @@
      "concept": "us-gaap:GrossProfit",
      "unit": "USD",
      "q": {
-      "value": 35056000000,
-      "start": "2026-02-27",
-      "end": "2026-05-28",
+      "value": 55165000000,
+      "start": "2026-09-04",
+      "end": "2026-12-03",
       "form": "10-Q",
-      "filed": "2026-06-25",
-      "accn": "0000723125-26-000015",
-      "fy": 2026,
-      "fp": "Q3",
-      "prevValue": 3508000000,
-      "prevEnd": "2025-05-29",
-      "yoyPct": 899.32
+      "filed": "2026-12-18",
+      "accn": "0000723125-26-000044",
+      "fy": 2027,
+      "fp": "Q1",
+      "prevValue": 7646000000,
+      "prevEnd": "2025-11-27",
+      "yoyPct": 621.49
      },
      "fy": {
       "value": 107504000000,
@@ -2717,17 +2717,17 @@
      "concept": "us-gaap:ResearchAndDevelopmentExpense",
      "unit": "USD",
      "q": {
-      "value": 1316000000,
-      "start": "2026-02-27",
-      "end": "2026-05-28",
+      "value": 1855000000,
+      "start": "2026-09-04",
+      "end": "2026-12-03",
       "form": "10-Q",
-      "filed": "2026-06-25",
-      "accn": "0000723125-26-000015",
-      "fy": 2026,
-      "fp": "Q3",
-      "prevValue": 965000000,
-      "prevEnd": "2025-05-29",
-      "yoyPct": 36.37
+      "filed": "2026-12-18",
+      "accn": "0000723125-26-000044",
+      "fy": 2027,
+      "fp": "Q1",
+      "prevValue": 1171000000,
+      "prevEnd": "2025-11-27",
+      "yoyPct": 58.41
      },
      "fy": {
       "value": 5650000000,
@@ -2747,17 +2747,17 @@
      "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
      "unit": "USD",
      "q": {
-      "value": 8411000000,
-      "start": "2025-08-29",
-      "end": "2025-11-27",
+      "value": 48248000000,
+      "start": "2026-09-04",
+      "end": "2026-12-03",
       "form": "10-Q",
-      "filed": "2025-12-18",
-      "accn": "0000723125-25-000046",
-      "fy": 2026,
+      "filed": "2026-12-18",
+      "accn": "0000723125-26-000044",
+      "fy": 2027,
       "fp": "Q1",
-      "prevValue": 3244000000,
-      "prevEnd": "2024-11-28",
-      "yoyPct": 159.28
+      "prevValue": 8411000000,
+      "prevEnd": "2025-11-27",
+      "yoyPct": 473.63
      },
      "fy": {
       "value": 89675000000,
@@ -2777,17 +2777,17 @@
      "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
      "unit": "USD",
      "q": {
-      "value": 5389000000,
-      "start": "2025-08-29",
-      "end": "2025-11-27",
+      "value": 13210000000,
+      "start": "2026-09-04",
+      "end": "2026-12-03",
       "form": "10-Q",
-      "filed": "2025-12-18",
-      "accn": "0000723125-25-000046",
-      "fy": 2026,
+      "filed": "2026-12-18",
+      "accn": "0000723125-26-000044",
+      "fy": 2027,
       "fp": "Q1",
-      "prevValue": 3206000000,
-      "prevEnd": "2024-11-28",
-      "yoyPct": 68.09
+      "prevValue": 5389000000,
+      "prevEnd": "2025-11-27",
+      "yoyPct": 145.13
      },
      "fy": {
       "value": 30712000000,
@@ -2806,26 +2806,26 @@
    },
    "balance": {
     "equity": {
-     "value": 138378000000,
-     "end": "2026-09-03",
-     "form": "10-K",
-     "filed": "2026-10-09",
+     "value": 184197000000,
+     "end": "2026-12-03",
+     "form": "10-Q",
+     "filed": "2026-12-18",
      "unit": "USD",
      "concept": "us-gaap:StockholdersEquity"
     },
     "cash": {
-     "value": 38364000000,
-     "end": "2026-09-03",
-     "form": "10-K",
-     "filed": "2026-10-09",
+     "value": 62493000000,
+     "end": "2026-12-03",
+     "form": "10-Q",
+     "filed": "2026-12-18",
      "unit": "USD",
      "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
     },
     "sharesOutstanding": {
-     "value": 1131423212,
-     "end": "2026-10-02",
-     "form": "10-K",
-     "filed": "2026-10-09",
+     "value": 1130655076,
+     "end": "2026-12-10",
+     "form": "10-Q",
+     "filed": "2026-12-18",
      "unit": "shares",
      "concept": "dei:EntityCommonStockSharesOutstanding"
     }
@@ -2834,10 +2834,10 @@
     "status": "CHECK",
     "reason": "사업부 매출이 XBRL 세그먼트로 태그되지 않음 — 공시 원문 확인 필요",
     "filing": {
-     "form": "10-K",
-     "filed": "2026-10-09",
-     "accn": "0000723125-26-000023",
-     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+     "form": "10-Q",
+     "filed": "2026-12-18",
+     "accn": "0000723125-26-000044",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
     }
    }
   },

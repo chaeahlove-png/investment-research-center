@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-23T03:16:14Z",
+ "generatedAt": "2026-12-24T03:10:12Z",
  "source": "SEC EDGAR (data.sec.gov)",
  "companies": {
   "QCOM": {
@@ -830,6 +830,15 @@
    "filings": [
     {
      "form": "6-K",
+     "date": "2026-12-23",
+     "reportDate": "2026-11-30",
+     "accn": "0001046179-26-000884",
+     "desc": "6-K",
+     "items": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm"
+    },
+    {
+     "form": "6-K",
      "date": "2026-12-17",
      "reportDate": "2026-12-17",
      "accn": "0001046179-26-000878",
@@ -953,15 +962,6 @@
      "desc": "6-K",
      "items": "",
      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000658/tsm-revenue20260910.htm"
-    },
-    {
-     "form": "6-K",
-     "date": "2026-09-01",
-     "reportDate": "2026-09-01",
-     "accn": "0001046179-26-000552",
-     "desc": "6-K",
-     "items": "",
-     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000552/tsm-dividendadjustmentx202.htm"
     }
    ],
    "metrics": {
@@ -1119,6 +1119,15 @@
    "filings": [
     {
      "form": "6-K",
+     "date": "2026-12-23",
+     "reportDate": "2026-12-23",
+     "accn": "0001973239-26-000161",
+     "desc": "6-K",
+     "items": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000161/arm-20261223.htm"
+    },
+    {
+     "form": "6-K",
      "date": "2026-11-23",
      "reportDate": "2026-11-23",
      "accn": "0001973239-26-000155",
@@ -1242,15 +1251,6 @@
      "desc": "6-K",
      "items": "",
      "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000006/arm-20251231.htm"
-    },
-    {
-     "form": "6-K",
-     "date": "2026-02-04",
-     "reportDate": "2026-02-04",
-     "accn": "0001973239-26-000005",
-     "desc": "6-K",
-     "items": "",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000005/arm-20260204.htm"
     }
    ],
    "metrics": {

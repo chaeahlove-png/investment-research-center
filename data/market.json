@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T16:45:29Z",
+  "generatedAt": "2026-12-28T02:16:12Z",
   "runStatus": "OK",
   "collected": 4,
   "expected": 4,
@@ -63,7 +63,7 @@
       "prev": 125.7824,
       "prevDate": "2026-12-17",
       "source": "Federal Reserve H.10 · Nominal Broad U.S. Dollar Index (FRED DTWEXBGS)",
-      "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-10-26",
+      "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-10-29",
       "maxAgeDays": 14,
       "note": "Fed Broad 지수 · ICE DXY와 다른 지수 · 주 1회 발표",
       "fallbackUsed": false
@@ -77,7 +77,7 @@
       "prev": 84.47,
       "prevDate": "2026-12-21",
       "source": "U.S. EIA · WTI Cushing Spot (FRED DCOILWTICO)",
-      "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2026-10-26",
+      "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2026-10-29",
       "maxAgeDays": 14,
       "note": "EIA 현물가격 · 주 단위 갱신",
       "fallbackUsed": false
